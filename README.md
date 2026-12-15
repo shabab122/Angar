@@ -10,7 +10,7 @@ A restaurant platform for Bangladesh: a public React website, QR-code table orde
 2. [How to Run](#how-to-run)
 3. [Project Files](#project-files)
 4. [Technologies Used](#technologies-used)
-5. [Feature Overview and Version History](#feature-overview-and-version-history)
+5. [Feature Overview](#feature-overview-and-version-history)
 6. [Configuration Notes](#configuration-notes)
 7. [Testing and Production Readiness](#testing-and-production-readiness)
 8. [Troubleshooting](#troubleshooting)
@@ -310,22 +310,6 @@ angar-kitchen-react/
 | Events | Inquiry, spaces/packages, quote versions, expiring holds, overlap check, deposit record |
 | Admin | Live overview, sales reports/CSV, menu editing, availability controls, ordering pause, settings |
 | Menu guide | Budget, group size and spice matching from the current menu (no external AI) |
-
-### Release history
-
-| Version | Highlights |
-| --- | --- |
-| **v2.10** | **Local AI chatbot "Ask Angar"** (Ollama), grounded dish cards, private chat history, admin enable/pause, `npm run ai:check` |
-| **v2.9** | Shared customer accounts and loyalty across branches, customer instant updates, kitchen station routing with multiple printers, staff attendance and payroll, automatic purchase suggestions |
-| **v2.8** | Consolidated multi-branch dashboard, inter-branch stock transfer, native eCourier, technical monitoring, per-branch staff roles |
-| **v2.7** | Event configuration, live updates (SSE), courier and GPS tracking, custom permissions, multi-branch management, installable PWA with offline drafts |
-| **v2.6** | Physical stocktake, supplier returns and credit notes, expenses and operating result, kitchen tickets and thermal printer, automated staff alerts |
-| **v2.5** | Audit dashboard, staff 2FA, off-site backups, cash drawer and shifts, ingredient batches and expiry, suppliers and purchases |
-| **v2.4** | Automated backups and recovery, event/excess-payment refunds, order and reservation alerts, takeaway and delivery |
-| **v2.3** | Email verification and recovery, full/partial refunds, staff accounts, ingredient inventory, Tax/VAT and invoices |
-| **v2.2** | Split bills and partial payments, SSLCOMMERZ integration, customer accounts, coupons and loyalty, reservations and waiting list |
-| **v2.1** | Waiter/bill requests, food availability, sales reports, kitchen timers and alerts, order changes and cancellation |
-
 
 ### Event flow
 
